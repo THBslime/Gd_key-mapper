@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">GD Key Mapper</string>
+    <string name="service_description">Maps Bluetooth keyboard keys to simulated taps for Geometry Dash</string>
+</resources>

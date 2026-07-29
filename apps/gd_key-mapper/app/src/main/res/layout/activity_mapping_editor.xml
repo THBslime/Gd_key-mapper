@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <Switch android:id="@+id/switch_consume"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Consume mapped keys (prevent app receiving)"/>
+
+    <TextView android:id="@+id/text_mappings"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:text="Mappings..." android:paddingTop="12dp"/>
+
+    <Button android:id="@+id/btn_refresh"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Refresh" />
+
+    <Button android:id="@+id/btn_clear"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Clear common mappings" android:layout_marginTop="8dp"/>
+</LinearLayout>
